@@ -8,10 +8,6 @@ Instead of querying the database directly, the AI analyzes curated operational d
 
 Built as a portfolio project demonstrating applied LLM engineering, dashboard design, data visualization, secure cloud deployment, and AI-assisted business intelligence.
 
-**Live demo**
-
-[https://site-services-copilot-866129993555.us-central1.run.app](https://site-services-copilot-866129993555.us-central1.run.app)
-
 ---
 ## DEMO
 
